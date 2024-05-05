@@ -29,7 +29,7 @@ The repository is structured by topics covered in each week of the course, along
    - Related material:
      - https://github.com/Alsultfh/BESE394-Bioinfo_Pipelines/tree/main/RNAseq
 
-2. **Reasoning with data- Geneset_Cluster 
+2. **Reasoning with data- Geneset_Cluster:** 
 
 - Individual work:
      - GSE198256_ANALYSIS_DAY2_GENESETCLUSTER
