@@ -69,6 +69,7 @@ The repository is structured by topics covered in each week of the course, along
 7. **Spatial analysis:**
    - Group work:
      - https://github.com/Alsultfh/BESE394-Bioinfo_Pipelines/tree/main/Spatial
+     - https://github.com/lsudupe
 
   
    
